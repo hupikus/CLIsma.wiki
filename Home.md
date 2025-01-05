@@ -2,6 +2,10 @@
 
 `Future links:`
 
+### For users
+
+### For developers
+
 Creating CLIsma app
 
 Node
