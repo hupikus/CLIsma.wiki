@@ -1,7 +1,11 @@
-Welcome to the CLIsma wiki.
+## Welcome to the CLIsma wiki.
 
-Future links:
+`Future links:`
+
 Creating CLIsma app
+
 Node
+
 UI
+
 Receiving input
