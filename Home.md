@@ -6,7 +6,7 @@
 
 ### For developers
 
-Creating CLIsma app
+[Creating CLIsma app](https://github.com/hupikus/CLIsma/wiki/Creating-CLIsma-app)
 
 Node
 
