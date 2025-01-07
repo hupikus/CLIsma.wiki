@@ -4,7 +4,7 @@ Nevertheless custom apps can be installed if you have zip archive with it.
 
 Just execute `./main.py -i /path/to/archive {package-name}`.
 
-Removing apps is even easier; type `./main.py -r {package-name}`.
+Removing apps is even easier: type `./main.py -r {package-name}`.
 
 ## Default apps
 * **bangerplayer**
