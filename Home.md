@@ -1,6 +1,5 @@
 ## Welcome to the CLIsma wiki.
 
-`Future links:`
 
 ### For users
 
@@ -10,8 +9,8 @@
 
 [Creating CLIsma app](https://github.com/hupikus/CLIsma/wiki/Creating-CLIsma-app)
 
-Node
+[Node](https://github.com/hupikus/CLIsma/wiki/Node)
 
-UI
+[UI](https://github.com/hupikus/CLIsma/wiki/UI)
 
-Receiving input
+[Receiving input](https://github.com/hupikus/CLIsma/wiki/Receiving-input)
