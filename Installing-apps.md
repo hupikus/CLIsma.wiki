@@ -7,3 +7,15 @@ Just execute `./main.py -i /path/to/archive {package-name}`.
 Removing apps is even easier; type `./main.py -r {package-name}`.
 
 ## Default apps
+* **bangerplayer**
+* **colortest**
+* **default**
+* **desktop**
+* **error**
+* **fileman**
+* **log**
+* **menu**
+* **settings**
+* **terminal**
+* **textblot**
+* **textplayer**
