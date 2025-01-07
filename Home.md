@@ -3,7 +3,7 @@
 
 ### For users
 
-[Apps](https://github.com/hupikus/CLIsma/wiki/Installing-apps)
+[Apps](https://github.com/hupikus/CLIsma/wiki/Apps)
 
 ### For developers
 
