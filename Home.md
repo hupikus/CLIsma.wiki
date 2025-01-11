@@ -5,6 +5,9 @@
 
 [Apps](https://github.com/hupikus/CLIsma/wiki/Apps)
 
+
+[Shell mode](https://github.com/hupikus/CLIsma/wiki/Shell-mode)
+
 ### For developers
 
 [Creating CLIsma app](https://github.com/hupikus/CLIsma/wiki/Creating-CLIsma-app)
@@ -14,3 +17,5 @@
 [UI](https://github.com/hupikus/CLIsma/wiki/UI)
 
 [Receiving input](https://github.com/hupikus/CLIsma/wiki/Receiving-input)
+
+[Publish your package](https://github.com/hupikus/CLIsma/wiki/Publish-your-package)
