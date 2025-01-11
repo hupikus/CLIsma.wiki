@@ -4,4 +4,4 @@ You can just pack all the files directly in the zip folder! Just make sure all a
 Remember, if `icon.app` file is not in the package, icon would be default one.
 
 ## Publishing to public repo
-DM @hupikus in the discord preferally with basic info: name of the package, a description (short, about 4-15 words), category (Check [Categories](https://github.com/hupikus/CLIsma/wiki/Categories)) and zip package. Good luck!
+DM [@hupikus](https://discordapp.com/users/798018606364491806) in the discord preferally with basic info: name of the package, a description (short, about 4-15 words), category (Check [Categories](https://github.com/hupikus/CLIsma/wiki/Categories)) and zip package. Good luck!
