@@ -2,7 +2,7 @@
 In **CLIsma**, custom apps are the same as built-in ones.
 Developer only need to call prepared public methods to define behavior of the app.
 
-## Structure
+# Structure
 Each app have its own folder:
 
 > **coolapp/**
@@ -51,3 +51,5 @@ Which results in array = [3, 4, -8.0].
 ## config
 
 `config` file contains a preset for your application data. Unused yet.
+
+## 
