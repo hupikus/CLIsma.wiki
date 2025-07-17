@@ -1,6 +1,6 @@
 ## Intro
 In **CLIsma**, custom apps are the same as built-in ones.
-Developer only need to call prepared public methods to define behavior of the app, which is enough in most cases.
+Developer only need to call prepared public methods to define behavior of the app.
 
 ## Structure
 Each app have its own folder:
@@ -12,6 +12,8 @@ Each app have its own folder:
 > > **coolapp.py**
 > > 
 > > **icon.asc**
+> >
+> > **config**
 
 ## icon.asc
 
@@ -45,3 +47,7 @@ array[]=4
 array[]=-8.0
 ```
 Which results in array = [3, 4, -8.0].
+
+## config
+
+`config` file contains a preset for your application data. Unused yet.
