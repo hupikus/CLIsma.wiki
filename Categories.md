@@ -1,16 +1,16 @@
 # Category list
 
 ## Debug
-Apps that make debug easier. It's either debug of CLIsma or its apps.
+Debugging tools, either for CLIsma or for its apps.
 ## Desktops
-Basically you can replace standard Desktop app with custom. It is that kind of apps.
+Custom desktop applications.
 ## File management
 File managers, config editors, text editors, Storage analysis apps belong here.
 ## Games
-Why not?
+Games.
 ## Media
-Any apps that was created to work with media: images, videos, music, 3d etc.
+Apps working with images, videos, audio, 3d and similar.
 ## Systems
-Apps which do what CLIsma system apps do, but better. Or that system apps should do, but don't.
+Apps interacting with CLIsma's internal classes, such as WM, desktop, windows decorator, 
 ## Other
 Suggest your category or just pick 'Other'.
