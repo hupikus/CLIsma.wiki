@@ -4,7 +4,7 @@ In **CLIsma**, you have 12 preinstalled apps. They can be viewed via app menu in
 If you obtain a .zip archive of the package, install it with: `./main.py -i {package-name} /path/to/archive`.
 
 
-Remote 'repository' is hosted on Google drive.
+Remote package storage is hosted on Google drive.
 
 To install any application from it, use just a package name: `./main.py -i {package-name}`
 
