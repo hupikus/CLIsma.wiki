@@ -1,9 +1,10 @@
 # Intro
-In **CLIsma**, custom apps are the same as built-in ones.
-Developer only need to call prepared public methods to define behavior of the app.
+**CLIsma** stores all applications in 2 folders.
+First location is where default apps are - you could locate it in apps/default/ folder.
+All custom apps and their configs are usually in ~/.local/share/CLIsma/custom/apps/external/.
 
 # Structure
-Each app have its own folder:
+Each app has its own folder:
 
 > **coolapp/**
 > 
@@ -50,21 +51,24 @@ Which results in array = [3, 4, -8.0].
 
 ## config
 
-`config` file contains a preset for your application data. Unused yet.
+`config` file contains a preset for your application data.
 
 # Application code
 
 ## Getting started
 
-Once project is set up, it's time to write code. Main python file is the file that has class with the same name inside.
-  To work, your class should:
+After all this, project is all set. You may have noticed that python file name matches package name. Class name should also match the name.
+  For your app to work, your class should:
 * Inherit *apphabit*
-* Have minimal *__init__()*
-* Not have locking code. Otherwise you'll freeze the whole desktop. 
-CLIsma desktop is trusting to it's applications to work faster on old PC'S.
+* Have `__init__(self, id, node, controller, height, width, params)`
+* Respond properly to draw(self, delta); abort(self, delta); onresize(self, height, width).
 
-## Bare bones
+CLIsma desktop does not use multiprocessing or multicores. App should not have blocking code.
 
-Your app logic is placed into 2 functions: *draw()* and *process()*
-In *draw()*, you draw interface, in *process()*, you place loop logic.
-  Do not rely on a constant tick rate. User chooses they own rate. It is common to have TPS lower than FPS.
+To perform expensive operations, pick one option:
+* Split your task into small chunks that could execute in process(self, delta) and not harm the processing thread;
+* Instantiate a thread using python's builtin *threading* module.
+
+## Details
+* Users can set their process() rate to whatever they want.
+* You may look at *default* application's code in apps/default folder - it provides very compressed look at the api.
