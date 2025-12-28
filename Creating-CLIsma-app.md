@@ -69,6 +69,38 @@ To perform expensive operations, pick one option:
 * Split your task into small chunks that could execute in process(self, delta) and not harm the processing thread;
 * Instantiate a thread using python's builtin *threading* module.
 
+
+Let's paste this code into coolapp.py:
+
+```python
+from type.colors import Colors
+from integration.loghandler import Loghandler
+from apps.apphabit import apphabit
+
+class coolapp(apphabit):
+	def __init__(self, id, node, controller, height, width, params):
+		#base
+		self.id = id
+		self.node = node
+		self.controller = controller
+		self.height = height
+		self.width = width
+
+		#input
+		self.input_subscriptions = [controller.MouseEvents, controller.KeyboardEvents]
+
+		Loghandler.Log("Test app initialized")
+
+	def draw(self, delta):
+		self.node.clear()
+		self.node.appendStr(self.height // 2, 0, "Hello World!".center(self.width, ' '))
+
+	def abort(self):
+		pass
+```
+
+place your app folder in apps/default/ for test and open CLIsma.
+
 ## Details
 * Users can set their process() rate to whatever they want.
 * You may look at *default* application's code in apps/default folder - it provides very compressed look at the api.
