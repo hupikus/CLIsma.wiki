@@ -1,10 +1,29 @@
 # Intro
-**CLIsma** stores all applications in 2 folders.
-First location is where default apps are - you could locate it in apps/default/ folder.
-All custom apps and their configs are usually in ~/.local/share/CLIsma/custom/apps/external/.
+**CLIsma** has 3 classes of applications. they determine the path of an application.
+- default/ is used to refer to system applications.
+- external/ is used to refer to installed third party applications.
+- empty/ is a class that hints that app exists in memory only.
+- classless applications counts as not installed. instead, it uses its folder as class.
+
+All CLIsma save data, such as external/ applications, app saves, and wm preferences, is located in `~/.local/share/CLIsma/`.
+
+external/ application code is installed into `~/.local/share/CLIsma/custom/apps/external/`, and their saves - into `~/.local/share/CLIsma/config/apps/external/`
+
+Default applications could be found in the CLIsma source directory - `CLIsma/apps/default/`.
+
+# Node
+Node in CLIsma is a container for an application. Application is a module for its node.
+The other modules are usually UI and window decoration.
+
+Upon opening an application, for example "default/desktop", CLIsma:
+- creates empty node;
+- reaches for the folder; `apps/default/desktop/` in this example
+- reads code inside;
+- adds the application as a module.
+- initializes another modules.
 
 # Structure
-Each app has its own folder:
+Application folder could look like this:
 
 > **coolapp/**
 > 
@@ -19,8 +38,7 @@ Each app has its own folder:
 ## icon.asc
 
 Icon of your app. Should be 5 characters in width and 3 in height. If size is different or file is missing or corrupted, icon will be replaced with default one.
-  As .asc file format is universal for storing text arts in CLIsma, you should specify art size first: height and width.
-Example:
+Example contents of the file:
 
 ```
 3 5
