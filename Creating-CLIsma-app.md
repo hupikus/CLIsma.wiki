@@ -78,6 +78,7 @@ Which results in array = [3, 4, -8.0].
 After all this, project is all set. You may have noticed that python file name matches package name. Class name should also match the name.
   For your app to work, your class should:
 * Inherit *Window*
+* Have class named same as file name that is same as directory name
 * Have `__init__(self, node)`
 * Respond properly to draw(self, delta); abort(self, delta); resize(self, height, width).
 
@@ -120,4 +121,4 @@ place your app folder in apps/default/ for test and open CLIsma.
 
 ## Details
 * Users can set their process() rate to whatever they want.
-* You may look at *default* application's code in apps/default folder - it provides very compressed look at the api.
+* You may look at *default* application's code in apps/default folder - it provides very brief look at the api.
