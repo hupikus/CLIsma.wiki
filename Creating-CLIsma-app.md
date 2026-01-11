@@ -49,7 +49,7 @@ Example contents of the file:
 
 
 ## .app
-Basically, your node config. (Recommended to read about [Node](https://github.com/hupikus/CLIsma/wiki/Node) first)
+Your node config. (Recommended to read about [Node](https://github.com/hupikus/CLIsma/wiki/Node) first)
 
 .app file has its own parse format: value=key
 
@@ -77,11 +77,11 @@ Which results in array = [3, 4, -8.0].
 
 After all this, project is all set. You may have noticed that python file name matches package name. Class name should also match the name.
   For your app to work, your class should:
-* Inherit *apphabit*
-* Have `__init__(self, id, node, controller, height, width, params)`
-* Respond properly to draw(self, delta); abort(self, delta); onresize(self, height, width).
+* Inherit *Window*
+* Have `__init__(self, node)`
+* Respond properly to draw(self, delta); abort(self, delta); resize(self, height, width).
 
-CLIsma desktop does not use multiprocessing or multicores. App should not have blocking code.
+CLIsma desktop does not use multiprocessing or multiple cpu cores. App should not have blocking code.
 
 To perform expensive operations, pick one option:
 * Split your task into small chunks that could execute in process(self, delta) and not harm the processing thread;
@@ -93,16 +93,15 @@ Let's paste this code into coolapp.py:
 ```python
 from type.colors import Colors
 from integration.loghandler import Loghandler
-from apps.apphabit import apphabit
+from NodeSquad.modules.window import Window
 
-class coolapp(apphabit):
-	def __init__(self, id, node, controller, height, width, params):
-		#base
-		self.id = id
+class coolapp(Window):
+	def __init__(self node):
+		# Base
 		self.node = node
-		self.controller = controller
-		self.height = height
-		self.width = width
+		self.controller = node.controller
+		self.height = node.height
+		self.width = node.width
 
 		#input
 		self.input_subscriptions = [controller.MouseEvents, controller.KeyboardEvents]
