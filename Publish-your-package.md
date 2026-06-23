@@ -1,4 +1,4 @@
-## Distributing your game as zip archive
+## Distributing your package as zip archive
 You can just pack all the files directly in the zip folder! Just make sure all the necessary files are in the root of archive: python file and `.app`. Python file should be named exactly as the package name and contain class with the very same name. If not, package will be rejected by package manager.
 
 If `icon.app` file is missing, icon will be default one.
