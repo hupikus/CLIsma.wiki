@@ -79,10 +79,11 @@ After all this, project is all set. You may have noticed that python file name m
   For your app to work, your class should:
 * Inherit *Window*
 * Have class named same as file name that is same as directory name
-* Have `__init__(self, node)`
+* Have `__init__(self, node, args)`
 * Respond properly to draw(self, delta); abort(self, delta); resize(self, height, width).
 
-CLIsma desktop does not use multiprocessing or multiple cpu cores. App should not have blocking code.
+"args" could be None or any other data type.  
+CLIsma desktop does not use multiprocessing or multiple cpu cores. App should not have blocking code.  
 
 To perform expensive operations, pick one option:
 * Split your task into small chunks that could execute in process(self, delta) and not harm the processing thread;
@@ -97,14 +98,14 @@ from integration.loghandler import Loghandler
 from NodeSquad.modules.window import Window
 
 class coolapp(Window):
-	def __init__(self node):
+	def __init__(self, node, args = ''):
 		# Base
 		self.node = node
 		self.controller = node.controller
 		self.height = node.height
 		self.width = node.width
 
-		#input
+		# Input
 		self.input_subscriptions = [controller.MouseEvents, controller.KeyboardEvents]
 
 		Loghandler.Log("Test app initialized")
